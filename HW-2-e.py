@@ -1,4 +1,5 @@
-kg=float(input("kilo="))
-pounds=2.2 * kg
-print("pounds=" , pounds )
-
+digit=int(input("Digit="))
+lastdigit=digit%10
+withoutlastnumber=digit//10
+print("The last digit =",lastdigit)
+print("The digit without the last number=", withoutlastnumber)
